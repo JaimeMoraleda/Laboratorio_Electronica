@@ -4,7 +4,7 @@ Aplicación móvil multiplataforma desarrollada con **React Native y Expo** para
 
 El proyecto se desarrolla como parte de la Práctica de Evaluación Continua 3 de la asignatura Diseño y Despliegue de Aplicaciones Multiplataforma.
 
-**Repositorio:** [GitHub – Laboratorio de Electrónica](URL_DEL_REPOSITORIO)
+**Repositorio:** https://github.com/JaimeMoraleda/Laboratorio_Electronica
 
 ---
 
