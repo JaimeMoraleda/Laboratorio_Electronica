@@ -39,3 +39,15 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos temporales del sistema
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/
+.idea/
